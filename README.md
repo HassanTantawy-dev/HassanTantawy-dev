@@ -66,5 +66,5 @@ I take an idea from an empty repo to a deployed app: a responsive **React + Tail
 
 <div align="center">
   <b>Open to internships, junior full-stack roles, and freelance web work.</b><br/>
-  <a href="mailto:eng.hassantantawy@gmail.com">eng.hassantantawy@gmail.com</a> · Belbies, Ash-Sharqia, Egypt
+  <a href="mailto:eng.hassantantawy@gmail.com">eng.hassantantawy@gmail.com</a> · Bilbeis, Ash-Sharqia, Egypt
 </div>
