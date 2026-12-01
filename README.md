@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,55:14306b,100:2563eb&height=210&section=header&text=Hassan%20Tantawy&fontSize=52&fontColor=ffffff&desc=Full-Stack%20Web%20Developer&descAlignY=70&descSize=19" alt="Hassan Tantawy" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,55:14306b,100:2563eb&height=210&section=header&text=Hassan%20Tantawy&fontSize=52&fontColor=ffffff&desc=Frontend%20Developer%20%C2%B7%20React&descAlignY=70&descSize=19" alt="Hassan Tantawy" />
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3400&pause=1300&color=2563EB&center=true&vCenter=true&width=700&height=32&lines=React+%C2%B7+Laravel+%C2%B7+MySQL;I+build+products%2C+not+just+pages;Open+to+internships+and+junior+roles" alt="React · Laravel · MySQL" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3400&pause=1300&color=2563EB&center=true&vCenter=true&width=700&height=32&lines=React+%C2%B7+JavaScript+%C2%B7+Tailwind;I+turn+designs+into+interfaces;Open+to+internships+and+junior+frontend+roles" alt="React · JavaScript · Tailwind" />
 </p>
 
 <p align="center">
@@ -17,16 +17,16 @@
 
 ## 👋 About
 
-Third-year **Computer Science** student at the Faculty of Computers and Information, Zagazig University — and a full-stack web developer who ships complete products, not fragments.
+Third-year **Computer Science** student at the Faculty of Computers and Information, Zagazig University — and a frontend developer who turns designs into fast, responsive React interfaces.
 
-I take an idea from an empty repo to a deployed app: a responsive **React + Tailwind** interface, a validated API, a **MySQL** schema, and a real URL people can open. I care about the details users actually feel — fast pages, clear forms, no dead ends.
+I take a design from an empty folder to a deployed URL: **React + Tailwind**, clean component state, forms that validate, and data wired up through APIs. I care about the details users actually feel — fast pages, clear forms, no dead ends.
 
 ## 🔭 Currently
 
 - Building **AstroSync**, an astronaut health-monitoring console for **NASA Space Apps Challenge 2026** (team *AstroSync*).
-- Going deeper on the backend: **Laravel**, REST API design, and testing.
+- Going deeper on the frontend: **TypeScript**, testing, and how a React app talks to an API.
 - Picking up **PySpark** for data-engineering fundamentals.
-- Looking for an **internship** or **junior full-stack** role where I can own real features.
+- Looking for an **internship** or **junior frontend** role where I can own real features.
 
 ## 🚀 Selected Work
 
@@ -65,6 +65,6 @@ I take an idea from an empty repo to a deployed app: a responsive **React + Tail
 ## 📫 Contact
 
 <div align="center">
-  <b>Open to internships, junior full-stack roles, and freelance web work.</b><br/>
+  <b>Open to internships, junior frontend roles, and freelance web work.</b><br/>
   <a href="mailto:eng.hassantantawy@gmail.com">eng.hassantantawy@gmail.com</a> · Bilbeis, Ash-Sharqia, Egypt
 </div>
